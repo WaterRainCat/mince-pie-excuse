@@ -17,6 +17,7 @@ def main() -> None:
                  "Quarantining..."):
         print(f"[robot] {step}", flush=True)
         time.sleep(0.4)
+    print("[robot] Status: pastry quarantined. Gratitude pending.", flush=True)
     print()
     print(f'🤖 "{EXCUSE}"')
     output_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
